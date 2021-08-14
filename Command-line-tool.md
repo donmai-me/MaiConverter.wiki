@@ -10,7 +10,7 @@ To invoke the command-line tool in your terminal, the following format is used:
 `maiconverter OPERATION /PATH/TO/INPUT/FILE`
 
 Where `OPERATION` is one of the following:
-- ma2tosdt
+- [ma2tosdt](https://github.com/donmai-me/MaiConverter/wiki/Command-line-tool#ma2tosdt)
 - ma2tosimai
 - sdttoma2
 - sdttosimai
