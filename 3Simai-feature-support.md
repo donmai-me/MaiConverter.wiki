@@ -7,18 +7,18 @@ Metadata field support
 | --- | --- | --- |
 | title | :heavy_check_mark: | SimaiTransformer returns the value but it's only used in parse_file_str function |
 | artist | :heavy_check_mark: | SimaiTransformer returns the value but it's never used |
+| level | :heavy_check_mark: | SimaiTransformer returns the value but it's only used in parse_file_str function |
+| chart | :heavy_check_mark: | See list below |
 | smsg | :heavy_check_mark: | Ignored |
 | des | :heavy_check_mark: | Ignored |
 | freemsg | :heavy_check_mark: | Ignored |
 | first | :heavy_check_mark: | Ignored |
-| PVStart (MaiPad PLUS extension) | :heavy_check_mark: | Ignored |
-| PVEnd (MaiPad PLUS extension) | :heavy_check_mark: | Ignored |
 | wholebpm | :heavy_check_mark: | Ignored |
-| level | :heavy_check_mark: | SimaiTransformer returns the value but it's only used in parse_file_str function |
-| chart | :heavy_check_mark: | See list below |
 | amsg_first | :heavy_check_mark: | Ignored |
 | amsg_time | :heavy_check_mark: | Ignored |
 | amsg_content | :heavy_check_mark: | Ignored |
+| PVStart (MaiPad PLUS extension) | :heavy_check_mark: | Ignored |
+| PVEnd (MaiPad PLUS extension) | :heavy_check_mark: | Ignored |
 | demo_seek (MaiPad PLUS extension) | :heavy_check_mark: | Ignored |
 | demo_len (MaiPad PLUS extension) | :heavy_check_mark: | Ignored |
 
