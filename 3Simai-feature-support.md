@@ -11,8 +11,8 @@ Metadata field support
 | des | :heavy_check_mark: | Ignored |
 | freemsg | :heavy_check_mark: | Ignored |
 | first | :heavy_check_mark: | Ignored |
-| PVStart (Unknown extension) | :heavy_check_mark: | Ignored |
-| PVEnd (Unknown extension) | :heavy_check_mark: | Ignored |
+| PVStart (MaiPad PLUS extension) | :heavy_check_mark: | Ignored |
+| PVEnd (MaiPad PLUS extension) | :heavy_check_mark: | Ignored |
 | wholebpm | :heavy_check_mark: | Ignored |
 | level | :heavy_check_mark: | SimaiTransformer returns the value but it's only used in parse_file_str function |
 | chart | :heavy_check_mark: | See list below |
