@@ -47,6 +47,7 @@ Chart feature support
     - [x] EX modifier `1x-3[4:1],` `1ex-3[4:1],` 
     - [x] tapless modifiers `? ! $`
     - [x] star tap note to regular tap note modifier `@`
+    - [x] arbitrary slide delay `FxE[BPM#length]`
     - [ ] absolute duration specs
         - [ ] `[#1.5]`
         - [ ] `[160#2]`
