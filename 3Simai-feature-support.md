@@ -28,7 +28,7 @@ Chart feature support
 * [x] BPM `(float)`
 * [x] beat divisor `{4}`
     - [x] normal spec `{4}`
-    - [] absolute duration spec `{#0.25}`
+    - [ ] absolute duration spec `{#0.25}`
 * [x] end mark `E`
 * [x] TAP `B,`
     - [x] simplified BOTH/EACH TAP form (`16` `38` etc.; `123` and such are also allowed)
@@ -38,7 +38,7 @@ Chart feature support
 * [x] HOLD `Bh[length],`
     - [x] EX modifier `Bxh[length]`, `Bex[length]`
     - [x] normal duration spec `[x:y]`
-    - [] absolute duration spec `[#float]`
+    - [ ] absolute duration spec `[#float]`
     - [x] instant hold note `Bh,` `Bh[0:0]`
 * [x] SLIDE `FxE[length],`
     - [x] all track pattern `- ^ < > v p q s z pp qq V w`
@@ -47,10 +47,10 @@ Chart feature support
     - [x] EX modifier `1x-3[4:1],` `1ex-3[4:1],` 
     - [x] tapless modifiers `? ! $`
     - [x] star tap note to regular tap note modifier `@`
-    - [] absolute duration specs
-        - [] `[#1.5]`
-        - [] `[160#2]`
-        - [] `[3##1.5]`
+    - [ ] absolute duration specs
+        - [ ] `[#1.5]`
+        - [ ] `[160#2]`
+        - [ ] `[3##1.5]`
     - [x] instant slide note `1-3[0:0]`
 * [x] BOTH/EACH `note/note,`
     - [x] arbitrary number of concurrent notes allowed
