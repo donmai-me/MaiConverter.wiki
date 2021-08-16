@@ -32,19 +32,19 @@ Chart feature support
 * [x] end mark `E`
 * [x] TAP `B,`
     - [x] simplified BOTH/EACH TAP form (`16` `38` etc.; `123` and such are also allowed)
-    - [x] BREAK modifier `Bb,`
+    - [x] BREAK modifier `Bb`
     - [x] EX modifier `Bx`, `Bex`
-    - [x] star-shape modifier `B$,` `Bb$, B$b,` `B$$,`
+    - [x] star-shape modifier `B$`, `Bb$, B$b`, `B$$,`
 * [x] HOLD `Bh[length],`
     - [x] EX modifier `Bxh[length]`, `Bex[length]`
-    - [x] normal duration spec `[x:y]`
+    - [x] normal duration `[x:y]`
     - [ ] absolute duration `[#float]`
-    - [x] instant hold note `Bh,` `Bh[0:0]`
+    - [x] instant hold note `Bh`, `Bh[0:0]`
 * [x] SLIDE `FxE[length],`
     - [x] all track pattern `- ^ < > v p q s z pp qq V w`
     - [x] multiple tracks sharing one start `1-3[4:1]*-4[4:1]`
     - [x] BREAK modifier `1b-3[4:1],`
-    - [x] EX modifier `1x-3[4:1],` `1ex-3[4:1],` 
+    - [x] EX modifier `1x-3[4:1]`, `1ex-3[4:1],` 
     - [x] tapless modifiers `? ! $`
     - [x] star tap note to regular tap note modifier `@`
     - [x] arbitrary slide delay `FxE[BPM#length]`
